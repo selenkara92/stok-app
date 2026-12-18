@@ -4,6 +4,7 @@ const products = [
   { id: 2, name: 'Pencil', qty: 450 },
   { id: 3, name: 'Stapler', qty: 15 },
   { id: 4, name: 'Eraser', qty: 80 },
+  { id: 5, name: 'Paper', qty: 80 },
 ];
 
 module.exports = { products };
